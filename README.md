@@ -317,6 +317,7 @@
 | **SimilarWeb** | 网站流量分析 | [官网](https://www.similarweb.com) |
 | **Exploding Topics** | 新兴趋势发现 | [官网](https://explodingtopics.com) |
 | **AliExpress Dropshipping Center** | 速卖通选品 | [官网](https://sell.aliexpress.com) |
+| **TikTok Shop Fee Calculator** | TikTok Shop 美国站 referral fee（6%/5%）、达人佣金、到手与保本价计算，免费免注册 | [官网](https://tiktok-shop-fee-calculator.pages.dev/) |
 
 > 📖 **参考来源**: [Helium 10 vs Jungle Scout](https://garlicpressseller.com/helium-10-vs-jungle-scout-in-2025/) | [雨果跨境选品](https://m.cifnews.com/vs/009b)
 
